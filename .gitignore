@@ -1,0 +1,8 @@
+# Сборка MinGW/Win32
+*.exe
+*.o
+*.obj
+*.res
+*.pdb
+*.log
+*.tmp
